@@ -819,3 +819,6 @@ html { scroll-behavior: smooth; }
 .shp-card-brand { display: block; margin-bottom: 2px; font-size: 12px; font-weight: 700; letter-spacing: .02em; color: var(--shp-sub); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .shp-seller-apply .shp-row-wide { grid-column: 1 / -1; }
 .shp-seller-apply .shp-row input[type=file] { padding: 9px 10px; background: var(--shp-card); }
+.shp-cfdi-help { display: block; margin-top: 4px; font-size: 12px; line-height: 1.5; color: var(--shp-sub, #6b7684); }
+.shp-cfdi-fields select { width: 100%; }
+.shp-seller-apply .shp-apply-terms-body { max-height: 260px; overflow-y: auto; padding: 12px 14px; border: 1px solid var(--shp-border); border-radius: 10px; background: var(--shp-bg, transparent); font-size: 13.5px; line-height: 1.65; color: var(--shp-text, inherit); overflow-wrap: anywhere; }

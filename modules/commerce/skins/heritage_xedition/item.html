@@ -95,7 +95,19 @@
 	</div>
 	@endif
 
-	@if (!empty($item_seller))
+	@if (!empty($item_seller) && isset($item_seller->info_rows))
+	@if (!empty($item_seller->info_show))
+	<div class="shp-section shp-seller-info">
+		<h2>{{ $lang->mk_seller_info }}</h2>
+		<dl>
+			@foreach ($item_seller->info_rows as $shp_si)
+			<div><dt>{{ $shp_si->label }}</dt><dd>{{ $shp_si->value }}</dd></div>
+			@endforeach
+		</dl>
+		<p class="shp-seller-note">{{ sprintf($lang->mk_intermediary_note, $shop_config->biz_name ?: (Context::getSiteTitle() ?: parse_url(Context::getDefaultUrl(), PHP_URL_HOST))) }}</p>
+	</div>
+	@endif
+	@elseif (!empty($item_seller))
 	<div class="shp-section shp-seller-info">
 		<h2>{{ $lang->mk_seller_info }}</h2>
 		<dl>
